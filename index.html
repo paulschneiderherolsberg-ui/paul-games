@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090d13">
+<meta name="description" content="Paul Games – eigene Spielideen, eigene Projekte und unabhängige Spieleentwicklung.">
+<title>Paul Games | Indie Game Development</title>
+<style>
+:root{color-scheme:dark;--bg:#090d13;--surface:#101722;--line:#253140;--light:#f6f7fa;--muted:#a9b5c5;--blue:#61c7ff;--orange:#ffb35a;--red:#ff6555}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:95px}body{margin:0;background:var(--bg);color:var(--light);font-family:Inter,Arial,Helvetica,sans-serif;line-height:1.55}button,a{-webkit-tap-highlight-color:transparent}a{color:inherit;text-decoration:none}a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:5px}h1,h2,h3,p{margin:0}.wrap{max-width:1160px;width:calc(100% - 64px);margin:auto}.mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:12px;letter-spacing:.13em;text-transform:uppercase}.header{position:sticky;top:0;z-index:20;background:#090d13ed;border-bottom:1px solid var(--line);backdrop-filter:blur(16px)}.nav{display:flex;align-items:center;justify-content:space-between;min-height:74px;gap:24px}.brand{display:flex;align-items:center;gap:12px;font-size:18px;font-weight:900;letter-spacing:-.05em;white-space:nowrap}.brand-mark{display:grid;place-items:center;width:34px;height:34px;color:#090d13;background:var(--blue);font-size:14px;font-weight:1000;letter-spacing:-.08em;transform:skew(-8deg);border-radius:3px}.brand-mark span{transform:skew(8deg)}.brand em{font-style:normal;color:var(--blue)}.links{display:flex;align-items:center;gap:29px;font-size:14px;font-weight:700;color:var(--muted)}.links a:hover,.links a[aria-current="location"]{color:var(--light)}.nav-btn{border:1px solid var(--line);padding:9px 14px;border-radius:4px;color:var(--light)!important}.nav-btn:hover{border-color:var(--blue)}.menu{display:none;background:none;border:1px solid var(--line);border-radius:4px;color:var(--light);font:inherit;padding:8px 12px;cursor:pointer}
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 82% 40%,#142e49a0,transparent 58%),linear-gradient(180deg,#0b111b 0%,#090d13 100%)}.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#8bb2d411 1px,transparent 1px),linear-gradient(90deg,#8bb2d411 1px,transparent 1px);background-size:50px 50px;mask-image:linear-gradient(90deg,transparent 0%,#000 85%);pointer-events:none}.hero-inner{position:relative;display:grid;grid-template-columns:1.06fr .94fr;align-items:center;gap:55px;min-height:650px;padding:70px 0}.eyebrow{display:flex;align-items:center;gap:9px;color:var(--blue);margin-bottom:20px;font-weight:700}.dot{width:7px;height:7px;background:var(--blue);border-radius:50%;box-shadow:0 0 15px var(--blue)}h1{font-size:clamp(54px,7vw,100px);line-height:.98;font-weight:1000;letter-spacing:-.075em;text-transform:uppercase}h1 .accent{display:block;color:var(--blue);text-shadow:0 0 60px #61c7ff26}h1 .last{display:block;color:var(--light)}.intro{max-width:520px;color:var(--muted);font-size:18px;margin:27px 0 31px}.actions{display:flex;flex-wrap:wrap;gap:12px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:14px;font-weight:800;font-size:14px;padding:13px 20px;min-height:48px;border-radius:4px;transition:background .2s,transform .2s}.btn:hover{transform:translateY(-3px)}.primary{background:var(--blue);color:#09101a}.primary:hover{background:#a0dfff}.secondary{border:1px solid #435367;background:#0e1723}.secondary:hover{border-color:var(--blue)}.arrow{font-size:20px;line-height:1}
+.visual{position:relative;min-height:375px;display:grid;place-items:center}.orb{position:absolute;width:82%;aspect-ratio:1;border:1px solid #61c7ff40;border-radius:50%;background:radial-gradient(circle,#61c7ff17,transparent 64%);box-shadow:0 0 80px #339bff16;animation:rotate 18s linear infinite}.orb:after,.orb:before{content:"";position:absolute;inset:8%;border-radius:50%;border:1px dashed #61c7ff43}.orb:before{inset:-9%;border:1px solid #61c7ff21}.orbit-dot{position:absolute;top:15%;left:10%;width:12px;height:12px;border-radius:50%;background:var(--orange);box-shadow:0 0 16px var(--orange)}.console{position:relative;width:min(100%,440px);background:linear-gradient(140deg,#142332f5,#0b1019);border:1px solid #466982;border-radius:9px;overflow:hidden;box-shadow:0 28px 80px #0008;transform:rotate(-3deg)}.console-head{padding:12px 16px;border-bottom:1px solid #304457;display:flex;align-items:center;gap:7px;color:var(--muted)}.console-head i{width:8px;height:8px;border-radius:50%;background:#627083}.console-head i:first-child{background:var(--red)}.console-head i:nth-child(2){background:var(--orange)}.console-head i:nth-child(3){background:var(--blue)}.console-head b{margin-left:auto;font-weight:400;font-size:10px}.code{padding:25px 22px 26px;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:clamp(11px,1.65vw,15px);line-height:2;color:#dce7f3;white-space:pre-wrap}.code .n{color:#60738b}.code .b{color:var(--blue)}.code .o{color:var(--orange)}.code .r{color:#ff8577}.console-foot{display:flex;align-items:center;gap:9px;padding:13px 16px;background:#152536;color:var(--blue);font-size:10px}.cursor{animation:blink 1.1s steps(2) infinite;color:var(--blue)}@keyframes rotate{to{transform:rotate(360deg)}}@keyframes blink{50%{opacity:0}}
+section:not(.hero){padding:86px 0}.section-label{color:var(--blue);font-weight:700;margin-bottom:12px}.section-title{font-size:clamp(32px,5vw,55px);line-height:1.06;letter-spacing:-.05em;font-weight:900}.section-intro{color:var(--muted);max-width:560px;margin-top:12px}.projects{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:35px}.project{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--surface);transition:transform .25s,border-color .25s}.project:hover{transform:translateY(-4px);border-color:#5a7187}.cover{position:relative;isolation:isolate;overflow:hidden;min-height:210px;aspect-ratio:2.2;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;padding:24px}.cover:before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(0deg,#080b12b0,transparent 90%)}.engine{background:radial-gradient(ellipse at 80% 10%,#b8441c90,transparent 65%),linear-gradient(120deg,#17171a,#421d14);color:#fff}.city{background:radial-gradient(ellipse at 80% 0%,#187eb97a,transparent 70%),linear-gradient(130deg,#141b28,#0b263e);color:#fff}.cover small{font-size:11px;color:#fff9;letter-spacing:.15em;margin-bottom:5px}.cover strong{font-size:clamp(24px,4vw,47px);letter-spacing:-.06em;line-height:.97;font-weight:1000;font-style:italic;max-width:90%;text-shadow:0 2px 18px #0008}.cover .line{height:4px;width:56px;background:var(--orange);margin-top:14px}.city .line{background:var(--blue)}.garage-shape{position:absolute;z-index:-1;width:245px;height:245px;border:22px double #ffb35a4d;border-radius:50%;right:-30px;top:-18px;transform:rotate(-15deg);background:repeating-conic-gradient(#ffb35a19 0deg 15deg,transparent 15deg 45deg);box-shadow:0 0 50px #ff5b2240}.skyline{position:absolute;z-index:-1;right:5px;bottom:0;width:62%;height:90%;background:repeating-linear-gradient(90deg,#3faeed3b 0 2px,transparent 2px 13px),linear-gradient(180deg,#4ba5d340,#0b1f37);clip-path:polygon(0 100%,0 60%,9% 60%,9% 35%,22% 35%,22% 67%,30% 67%,30% 22%,43% 22%,43% 42%,55% 42%,55% 10%,64% 10%,64% 52%,74% 52%,74% 28%,83% 28%,83% 64%,92% 64%,92% 43%,100% 43%,100% 100%)}.project-info{padding:24px}.project-meta{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase}.project-meta i{width:7px;height:7px;border-radius:50%;background:var(--orange)}.city-meta i{background:var(--blue)}.project h3{margin:13px 0 7px;font-size:25px;line-height:1.1;letter-spacing:-.03em}.project p{color:var(--muted);font-size:15px}.project details{border-top:1px solid var(--line);margin-top:20px;padding-top:13px}.project summary{cursor:pointer;color:var(--light);font-weight:700;font-size:14px}.project details p{margin-top:11px}.notice{font-size:13px;color:var(--muted);margin:18px 0 0}
+.about{border-top:1px solid var(--line);background:linear-gradient(120deg,#0e1620,#090d13)}.about-layout{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.about-text p{color:var(--muted);max-width:620px;font-size:17px;margin-top:20px}.steps{display:grid;gap:10px}.step{display:flex;align-items:center;gap:15px;padding:17px 18px;background:#121b27;border:1px solid var(--line);border-radius:6px}.step-icon{display:grid;place-items:center;width:39px;height:39px;flex-shrink:0;background:#20374c;color:var(--blue);border-radius:4px;font-size:23px;font-weight:900}.step:nth-child(2) .step-icon{background:#3b2b21;color:var(--orange)}.step:nth-child(3) .step-icon{background:#3c2226;color:var(--red)}.step strong{display:block;font-size:16px}.step p{color:var(--muted);font-size:13px}.footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:13px}.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:16px}.footer .brand{font-size:15px}.footer .brand-mark{width:27px;height:27px;font-size:11px}
+@media(max-width:850px){.hero-inner{gap:20px;min-height:560px}.visual{min-height:280px}.about-layout{gap:28px}.wrap{width:calc(100% - 40px)}.links{gap:17px}.intro{font-size:16px}}@media(max-width:650px){.nav{min-height:62px;flex-wrap:wrap;gap:0}.menu{display:block}.links{display:none;width:100%;padding:10px 0 18px;flex-direction:column;align-items:stretch;gap:0}.links.open{display:flex}.links a{padding:11px 0}.links .nav-btn{padding:11px 14px;margin-top:6px}.hero-inner{display:flex;flex-direction:column;align-items:stretch;padding:58px 0 39px;gap:28px;min-height:0}h1{font-size:clamp(49px,11vw,75px)}.visual{width:100%;min-height:290px;max-width:455px;align-self:center}.orb{width:59%}.console{width:94%}.code{font-size:12px;padding:18px}.intro{margin:20px 0 25px}.projects,.about-layout{grid-template-columns:1fr;gap:18px}section:not(.hero){padding:55px 0}.cover{min-height:175px}.cover strong{font-size:34px}.about-text p{font-size:16px}.steps{margin-top:15px}.footer-inner{flex-wrap:wrap}.wrap{width:calc(100% - 34px)}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}} 
+</style>
+</head>
+<body>
+<header class="header">
+<nav class="nav wrap" aria-label="Hauptnavigation">
+<a class="brand" href="#start" aria-label="Paul Games Startseite"><span class="brand-mark"><span>PG</span></span>PAUL<em>GAMES</em></a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="navigation">Menü</button>
+<div class="links" id="navigation"><a href="#start">Start</a><a href="#spiele">Spiele</a><a href="#ueber">Über mich</a><a class="nav-btn" href="#spiele">Meine Projekte ↗</a></div>
+</nav>
+</header>
+<main>
+<section class="hero" id="start">
+<div class="wrap hero-inner">
+<div>
+<div class="eyebrow mono"><span class="dot"></span> Indie Game Development</div>
+<h1>Ich mache<span class="accent">meine</span><span class="last">eigenen Spiele.</span></h1>
+<p class="intro">Hey, ich bin Paul. Unter dem Namen Paul Games entwickle ich eigene Videospiele, probiere neue Ideen aus und baue meine eigenen Spielwelten.</p>
+<div class="actions"><a class="btn primary" href="#spiele">Meine Spiele <span class="arrow" aria-hidden="true">↗</span></a><a class="btn secondary" href="#ueber">Über mich</a></div>
+</div>
+<div class="visual" aria-hidden="true">
+<div class="orb"><span class="orbit-dot"></span></div>
+<div class="console"><div class="console-head"><i></i><i></i><i></i><b class="mono">PAUL GAMES / DEV</b></div><div class="code"><span class="n">01</span>  <span class="b">const</span> studio = <span class="o">"Paul Games"</span>;
+<span class="n">02</span>  <span class="b">const</span> idea = <span class="o">"Make it playable"</span>;
+<span class="n">03</span>
+<span class="n">04</span>  <span class="r">function</span> buildGame() {
+<span class="n">05</span>    design();
+<span class="n">06</span>    code();
+<span class="n">07</span>    play();
+<span class="n">08</span>  }
+<span class="n">09</span>  buildGame();<span class="cursor">▌</span></div><div class="console-foot mono"><span class="dot"></span> Ready to build</div></div>
+</div>
+</div>
+</section>
+<section id="spiele">
+<div class="wrap">
+<p class="section-label mono">Portfolio</p>
+<h2 class="section-title">Meine Spiele &amp; Projekte</h2>
+<p class="section-intro">Eigene Ideen werden zu spielbaren Projekten. Hier findest du eine Übersicht.</p>
+<div class="projects">
+<article class="project"><div class="cover engine"><div class="garage-shape"></div><small class="mono">Motorsport &amp; Tuning</small><strong>MOTORWERK</strong><span class="line"></span></div>
+<div class="project-info"><div class="project-meta"><i></i> Eigenes Projekt</div><h3>MOTORWERK</h3><p>Ein Spiel rund um Motoren, Autos und individuelles Tuning.</p><details><summary>Projekt ansehen</summary><p>Die Idee: Motoren selbst tunen und entdecken, wie verschiedene Teile zusammenwirken. Ein öffentlicher Spiel-Link ist noch nicht eingetragen.</p></details></div>
+</article>
+<article class="project"><div class="cover city"><div class="skyline"></div><small class="mono">Stadt &amp; Open World</small><strong>METRO VICE<br>STREET LEGENDS</strong><span class="line"></span></div>
+<div class="project-info"><div class="project-meta city-meta"><i></i> Eigenes Projekt</div><h3>Metro Vice: Street Legends</h3><p>Ein eigenes Spielprojekt mit einer urbanen Spielwelt.</p><details><summary>Projekt ansehen</summary><p>Dieses Projekt dreht sich um eine offene Stadtwelt. Ein öffentlicher Spiel-Link ist noch nicht eingetragen.</p></details></div>
+</article>
+</div>
+<p class="notice">Weitere Projekte und Spiel-Links werden hier ergänzt.</p>
+</div>
+</section>
+<section class="about" id="ueber">
+<div class="wrap about-layout">
+<div class="about-text"><p class="section-label mono">Über Paul Games</p><h2 class="section-title">Vom Kopf<br>ins Spiel.</h2><p>Ich entwickle Spiele, weil ich meine eigenen Ideen umsetzen will. Mich interessiert, wie aus einem Konzept nach und nach etwas entsteht, das man selbst spielen kann.</p><p>Paul Games ist mein Platz für neue Projekte, Experimente und alles rund ums Game Development.</p></div>
+<div class="steps" aria-label="So entstehen meine Spiele"><div class="step"><div class="step-icon" aria-hidden="true">✦</div><div><strong>Ideen entwickeln</strong><p>Neue Spielkonzepte und Welten ausdenken.</p></div></div><div class="step"><div class="step-icon" aria-hidden="true">&lt;/&gt;</div><div><strong>Spiele bauen</strong><p>Mechaniken, Design und Code zusammenbringen.</p></div></div><div class="step"><div class="step-icon" aria-hidden="true">▶</div><div><strong>Testen und verbessern</strong><p>Spielen, ausprobieren und weiterentwickeln.</p></div></div></div>
+</div>
+</section>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#start"><span class="brand-mark"><span>PG</span></span>PAUL<em>GAMES</em></a><span>© <span id="year">2026</span> Paul Games</span><a href="#start">Nach oben ↑</a></div></footer>
+<script>
+const menu=document.querySelector('.menu'),nav=document.querySelector('.links');
+function closeMenu(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}
+menu.addEventListener('click',()=>{let open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open))});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
+document.querySelector('#year').textContent=new Date().getFullYear();
+if('IntersectionObserver' in window){const obs=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){nav.querySelectorAll('a').forEach(a=>{if(a.getAttribute('href')==='#'+entry.target.id){a.setAttribute('aria-current','location')}else{a.removeAttribute('aria-current')}})}})},{rootMargin:'-20% 0px -45% 0px'});document.querySelectorAll('main section').forEach(s=>obs.observe(s))}
+</script>
+</body>
+</html>
